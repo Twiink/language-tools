@@ -1,5 +1,11 @@
 # @sveltejs/ts-content-mapper
 
+## 0.2.2
+
+### Patch Changes
+
+-   perf: reuse cached Svelte transformations across `svelte-check --tsgo --incremental` runs ([#3319](https://github.com/sveltejs/language-tools/pull/3319))
+
 ## 0.2.1
 
 ### Patch Changes
